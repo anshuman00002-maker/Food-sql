@@ -29,6 +29,8 @@ The project includes four CSVs covering January through June 2024:
 
 The dashboard is published at [QuickBite Delivery Operations](https://anshuman00002-maker.github.io/Food-sql/) when GitHub Pages deployment is enabled. The `.github/workflows/pages.yml` workflow deploys the `docs/` directory after changes are pushed to `main`. If the site has not appeared yet, check the workflow run in the repository's **Actions** tab and set **Settings > Pages > Build and deployment > Source** to **GitHub Actions** if GitHub requests a publishing source.
 
+The Vercel project uses `vercel.json` to serve `docs/` at the site root, so the dashboard opens directly at [foodssql.vercel.app](https://foodssql.vercel.app/) after Vercel finishes deploying the latest `main` commit.
+
 ## Run in MySQL Workbench
 
 Requires MySQL 8.0 or newer. The setup script uses `LOAD DATA LOCAL INFILE`.
