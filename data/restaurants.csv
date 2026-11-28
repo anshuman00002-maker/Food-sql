@@ -1,0 +1,221 @@
+restaurant_id,city,area,cuisine,restaurant_name,commission_pct
+1,Bengaluru,Indiranagar,Pizza,Happy Express 1,22
+2,Bengaluru,Indiranagar,South Indian,Happy Cafe 2,20
+3,Bengaluru,Whitefield,Fast Food,Desi Kitchen 3,20
+4,Delhi,Rohini,South Indian,Tasty Darbar 4,25
+5,Bengaluru,HSR Layout,Desserts,Fresh Tadka 5,20
+6,Hyderabad,Banjara Hills,North Indian,Spice Corner 6,20
+7,Mumbai,Dadar,Street Food,Happy Junction 7,22
+8,Delhi,Karol Bagh,North Indian,Smoky Kitchen 8,20
+9,Hyderabad,Secunderabad,South Indian,Spice Darbar 9,22
+10,Bengaluru,Koramangala,Fast Food,Royal Tadka 10,22
+11,Delhi,Rohini,Chinese,Royal Cafe 11,20
+12,Bengaluru,Marathahalli,North Indian,Royal Kitchen 12,20
+13,Hyderabad,Kukatpally,North Indian,Classic Corner 13,22
+14,Delhi,Saket,Biryani,Fresh House 14,22
+15,Hyderabad,Banjara Hills,South Indian,Royal Junction 15,20
+16,Bengaluru,Koramangala,Street Food,Smoky Bowl 16,20
+17,Delhi,Rohini,Pizza,Golden Kitchen 17,20
+18,Delhi,Karol Bagh,Biryani,Golden Bowl 18,22
+19,Hyderabad,Madhapur,Fast Food,Urban Corner 19,22
+20,Mumbai,Borivali,South Indian,Happy Junction 20,20
+21,Mumbai,Dadar,Chinese,Grand Tadka 21,18
+22,Bengaluru,Koramangala,Desserts,Spice House 22,22
+23,Mumbai,Andheri,Street Food,Little Bites 23,20
+24,Delhi,Saket,North Indian,Tasty Bowl 24,20
+25,Delhi,Rohini,Chinese,Little Darbar 25,20
+26,Mumbai,Andheri,Pizza,Grand Darbar 26,20
+27,Bengaluru,HSR Layout,South Indian,Little Tadka 27,20
+28,Bengaluru,Jayanagar,Chinese,Grand Kitchen 28,20
+29,Mumbai,Colaba,North Indian,Grand Tadka 29,22
+30,Delhi,Karol Bagh,Healthy,Little Corner 30,18
+31,Bengaluru,Indiranagar,North Indian,Spice Darbar 31,18
+32,Delhi,Saket,Fast Food,Royal Kitchen 32,20
+33,Bengaluru,Koramangala,North Indian,Tasty Cafe 33,22
+34,Mumbai,Powai,South Indian,Fresh Cafe 34,20
+35,Mumbai,Powai,Street Food,Little Junction 35,25
+36,Mumbai,Andheri,North Indian,Urban Cafe 36,18
+37,Delhi,Karol Bagh,Desserts,Golden Darbar 37,20
+38,Delhi,Connaught Place,South Indian,Tasty Bites 38,25
+39,Bengaluru,Whitefield,Desserts,Classic Corner 39,22
+40,Delhi,Connaught Place,Chinese,Spice Bites 40,18
+41,Delhi,Connaught Place,Biryani,Urban Junction 41,20
+42,Delhi,Lajpat Nagar,Desserts,Happy House 42,20
+43,Hyderabad,Banjara Hills,North Indian,Happy Darbar 43,20
+44,Bengaluru,Indiranagar,Chinese,Smoky Kitchen 44,25
+45,Bengaluru,Indiranagar,Street Food,Urban Express 45,20
+46,Mumbai,Powai,South Indian,Golden Junction 46,20
+47,Bengaluru,Koramangala,Biryani,Golden Darbar 47,20
+48,Delhi,Saket,Street Food,Happy Tadka 48,22
+49,Bengaluru,Marathahalli,Pizza,Desi Cafe 49,20
+50,Delhi,Rohini,Street Food,Grand Bowl 50,25
+51,Bengaluru,Marathahalli,Biryani,Fresh Tadka 51,22
+52,Hyderabad,Kukatpally,Fast Food,Little Corner 52,25
+53,Bengaluru,Indiranagar,North Indian,Grand Express 53,18
+54,Delhi,Dwarka,Street Food,Desi House 54,20
+55,Bengaluru,Jayanagar,Chinese,Fresh Cafe 55,22
+56,Mumbai,Bandra,Biryani,Tasty Darbar 56,20
+57,Hyderabad,Gachibowli,Biryani,Fresh Darbar 57,25
+58,Delhi,Karol Bagh,South Indian,Spice Bites 58,20
+59,Delhi,Connaught Place,Continental,Royal Darbar 59,22
+60,Delhi,Karol Bagh,Fast Food,Little Darbar 60,18
+61,Mumbai,Colaba,Biryani,Spice Cafe 61,22
+62,Hyderabad,Madhapur,North Indian,Royal Express 62,20
+63,Mumbai,Andheri,Pizza,Spice Bites 63,25
+64,Bengaluru,Whitefield,Fast Food,Royal House 64,22
+65,Delhi,Saket,Street Food,Classic Express 65,22
+66,Delhi,Rohini,Biryani,Tasty Express 66,22
+67,Mumbai,Powai,Chinese,Classic Darbar 67,25
+68,Bengaluru,HSR Layout,Fast Food,Golden Tadka 68,18
+69,Bengaluru,Indiranagar,North Indian,Urban House 69,22
+70,Bengaluru,Marathahalli,South Indian,Tasty Kitchen 70,22
+71,Delhi,Saket,Biryani,Smoky Kitchen 71,18
+72,Delhi,Dwarka,Fast Food,Happy Corner 72,20
+73,Mumbai,Andheri,Continental,Golden Tadka 73,20
+74,Delhi,Dwarka,North Indian,Happy House 74,22
+75,Bengaluru,Jayanagar,Healthy,Classic Bites 75,20
+76,Hyderabad,Jubilee Hills,Chinese,Smoky Bites 76,20
+77,Bengaluru,Whitefield,North Indian,Smoky Corner 77,20
+78,Delhi,Rohini,Chinese,Smoky Junction 78,18
+79,Bengaluru,Whitefield,Fast Food,Smoky Bowl 79,22
+80,Delhi,Connaught Place,Chinese,Smoky Corner 80,18
+81,Delhi,Lajpat Nagar,Chinese,Little Kitchen 81,18
+82,Bengaluru,HSR Layout,Desserts,Classic Bites 82,20
+83,Mumbai,Borivali,Chinese,Little Tadka 83,20
+84,Bengaluru,Jayanagar,Continental,Smoky House 84,20
+85,Bengaluru,Indiranagar,South Indian,Fresh Junction 85,20
+86,Bengaluru,HSR Layout,North Indian,Happy Tadka 86,22
+87,Bengaluru,Whitefield,Biryani,Fresh Corner 87,22
+88,Hyderabad,Banjara Hills,Pizza,Tasty Cafe 88,22
+89,Hyderabad,Madhapur,Chinese,Urban Darbar 89,22
+90,Delhi,Dwarka,South Indian,Golden Corner 90,18
+91,Hyderabad,Secunderabad,Biryani,Classic Darbar 91,22
+92,Mumbai,Borivali,Desserts,Tasty Bowl 92,18
+93,Delhi,Karol Bagh,Biryani,Happy Corner 93,22
+94,Hyderabad,Kukatpally,Fast Food,Happy Junction 94,20
+95,Hyderabad,Banjara Hills,Chinese,Spice House 95,22
+96,Bengaluru,Koramangala,Fast Food,Fresh Darbar 96,18
+97,Bengaluru,Whitefield,Pizza,Classic House 97,18
+98,Delhi,Saket,North Indian,Little Bowl 98,20
+99,Delhi,Rohini,Continental,Grand Bowl 99,20
+100,Bengaluru,Jayanagar,Chinese,Grand Bites 100,20
+101,Hyderabad,Kukatpally,Biryani,Desi Junction 101,22
+102,Delhi,Connaught Place,Biryani,Fresh Corner 102,22
+103,Bengaluru,Indiranagar,Pizza,Fresh Bites 103,20
+104,Delhi,Dwarka,Biryani,Urban Corner 104,22
+105,Bengaluru,Jayanagar,Fast Food,Classic Cafe 105,20
+106,Mumbai,Dadar,South Indian,Little Express 106,25
+107,Delhi,Lajpat Nagar,South Indian,Tasty Tadka 107,22
+108,Delhi,Saket,Biryani,Classic Tadka 108,22
+109,Mumbai,Andheri,North Indian,Golden Bowl 109,18
+110,Mumbai,Borivali,North Indian,Smoky Tadka 110,20
+111,Bengaluru,Jayanagar,Pizza,Fresh Cafe 111,18
+112,Mumbai,Andheri,North Indian,Fresh Tadka 112,20
+113,Bengaluru,HSR Layout,Fast Food,Happy Tadka 113,22
+114,Mumbai,Colaba,Street Food,Fresh Corner 114,22
+115,Bengaluru,Jayanagar,Healthy,Happy Junction 115,22
+116,Delhi,Lajpat Nagar,North Indian,Classic Kitchen 116,20
+117,Bengaluru,Whitefield,Biryani,Smoky Express 117,25
+118,Bengaluru,Marathahalli,Biryani,Fresh Junction 118,22
+119,Delhi,Saket,Chinese,Little Bowl 119,20
+120,Bengaluru,HSR Layout,Chinese,Golden Bowl 120,18
+121,Bengaluru,Whitefield,Continental,Smoky Corner 121,22
+122,Hyderabad,Madhapur,North Indian,Golden Darbar 122,25
+123,Delhi,Connaught Place,Healthy,Royal Darbar 123,18
+124,Mumbai,Bandra,Desserts,Desi Darbar 124,20
+125,Hyderabad,Jubilee Hills,North Indian,Tasty Corner 125,22
+126,Hyderabad,Gachibowli,Chinese,Desi Bowl 126,22
+127,Bengaluru,Jayanagar,Biryani,Spice Express 127,20
+128,Mumbai,Dadar,Street Food,Little Cafe 128,20
+129,Bengaluru,Jayanagar,North Indian,Smoky Express 129,18
+130,Mumbai,Bandra,Street Food,Tasty Darbar 130,22
+131,Mumbai,Andheri,North Indian,Smoky Darbar 131,20
+132,Bengaluru,Marathahalli,South Indian,Classic Corner 132,22
+133,Hyderabad,Kukatpally,North Indian,Happy House 133,20
+134,Delhi,Connaught Place,Continental,Little Junction 134,22
+135,Bengaluru,Indiranagar,Continental,Little Junction 135,22
+136,Hyderabad,Gachibowli,Chinese,Fresh Kitchen 136,18
+137,Mumbai,Dadar,Pizza,Happy Express 137,20
+138,Delhi,Lajpat Nagar,North Indian,Desi Bites 138,22
+139,Mumbai,Dadar,Biryani,Royal Cafe 139,18
+140,Delhi,Karol Bagh,Chinese,Royal Bowl 140,22
+141,Bengaluru,Jayanagar,Biryani,Desi Corner 141,22
+142,Mumbai,Powai,South Indian,Classic Kitchen 142,20
+143,Bengaluru,Jayanagar,Fast Food,Royal Tadka 143,20
+144,Bengaluru,Marathahalli,Biryani,Little Bowl 144,25
+145,Delhi,Saket,Biryani,Fresh House 145,20
+146,Delhi,Lajpat Nagar,Biryani,Tasty Bites 146,22
+147,Mumbai,Borivali,Chinese,Desi Express 147,22
+148,Bengaluru,Jayanagar,Biryani,Tasty Express 148,25
+149,Mumbai,Dadar,Pizza,Smoky Darbar 149,20
+150,Delhi,Rohini,Fast Food,Tasty Kitchen 150,22
+151,Delhi,Dwarka,North Indian,Spice Tadka 151,25
+152,Mumbai,Dadar,Fast Food,Royal Bowl 152,25
+153,Hyderabad,Secunderabad,North Indian,Desi House 153,20
+154,Delhi,Rohini,Fast Food,Royal Express 154,20
+155,Bengaluru,Marathahalli,Pizza,Royal Corner 155,22
+156,Delhi,Lajpat Nagar,Fast Food,Spice Corner 156,22
+157,Hyderabad,Jubilee Hills,Desserts,Urban Cafe 157,20
+158,Bengaluru,Marathahalli,Chinese,Golden House 158,22
+159,Delhi,Dwarka,Continental,Little Junction 159,20
+160,Hyderabad,Jubilee Hills,Street Food,Golden Bites 160,20
+161,Mumbai,Colaba,Biryani,Happy Darbar 161,22
+162,Bengaluru,Jayanagar,South Indian,Golden House 162,22
+163,Delhi,Karol Bagh,Street Food,Classic Darbar 163,25
+164,Delhi,Karol Bagh,Biryani,Urban Darbar 164,18
+165,Delhi,Lajpat Nagar,North Indian,Desi House 165,18
+166,Delhi,Connaught Place,Chinese,Tasty Cafe 166,20
+167,Mumbai,Bandra,North Indian,Spice Darbar 167,20
+168,Delhi,Connaught Place,Biryani,Tasty Express 168,18
+169,Delhi,Lajpat Nagar,South Indian,Royal Corner 169,20
+170,Delhi,Saket,North Indian,Golden Junction 170,22
+171,Hyderabad,Jubilee Hills,Pizza,Classic Bowl 171,18
+172,Mumbai,Andheri,South Indian,Smoky Bites 172,22
+173,Hyderabad,Secunderabad,Continental,Tasty Corner 173,22
+174,Mumbai,Dadar,Fast Food,Smoky Express 174,18
+175,Mumbai,Dadar,Chinese,Tasty Corner 175,20
+176,Mumbai,Bandra,South Indian,Urban Kitchen 176,20
+177,Bengaluru,Marathahalli,North Indian,Golden Express 177,18
+178,Mumbai,Colaba,Chinese,Spice Junction 178,20
+179,Bengaluru,Marathahalli,Biryani,Desi Tadka 179,25
+180,Mumbai,Andheri,North Indian,Spice Darbar 180,25
+181,Delhi,Lajpat Nagar,Biryani,Urban Junction 181,22
+182,Mumbai,Borivali,South Indian,Royal Junction 182,18
+183,Delhi,Lajpat Nagar,North Indian,Fresh Kitchen 183,20
+184,Mumbai,Andheri,North Indian,Golden Tadka 184,18
+185,Mumbai,Andheri,South Indian,Urban Bowl 185,22
+186,Bengaluru,Marathahalli,Fast Food,Golden House 186,18
+187,Hyderabad,Gachibowli,South Indian,Desi Junction 187,20
+188,Delhi,Dwarka,Fast Food,Happy Express 188,20
+189,Bengaluru,Whitefield,Biryani,Royal Corner 189,25
+190,Hyderabad,Banjara Hills,Chinese,Little Corner 190,22
+191,Bengaluru,Jayanagar,Continental,Desi Darbar 191,18
+192,Delhi,Saket,Street Food,Smoky Express 192,25
+193,Mumbai,Colaba,South Indian,Little Corner 193,20
+194,Hyderabad,Secunderabad,Biryani,Royal Corner 194,22
+195,Mumbai,Bandra,Biryani,Urban Kitchen 195,22
+196,Bengaluru,Marathahalli,Chinese,Classic Tadka 196,18
+197,Mumbai,Dadar,Chinese,Royal Kitchen 197,18
+198,Bengaluru,Jayanagar,Continental,Golden Bites 198,20
+199,Mumbai,Bandra,Fast Food,Spice House 199,22
+200,Bengaluru,Koramangala,Street Food,Tasty Junction 200,22
+201,Delhi,Dwarka,Chinese,Happy Cafe 201,22
+202,Delhi,Dwarka,Fast Food,Tasty Cafe 202,20
+203,Delhi,Connaught Place,Biryani,Classic Kitchen 203,22
+204,Bengaluru,Whitefield,Desserts,Golden Darbar 204,20
+205,Delhi,Saket,South Indian,Golden House 205,22
+206,Mumbai,Bandra,North Indian,Urban Bowl 206,22
+207,Bengaluru,Koramangala,Desserts,Golden Cafe 207,20
+208,Delhi,Karol Bagh,Street Food,Classic Cafe 208,20
+209,Delhi,Rohini,North Indian,Tasty Cafe 209,18
+210,Delhi,Lajpat Nagar,Healthy,Tasty House 210,18
+211,Mumbai,Bandra,Biryani,Royal Darbar 211,22
+212,Bengaluru,Jayanagar,North Indian,Urban Junction 212,22
+213,Delhi,Rohini,South Indian,Royal Kitchen 213,22
+214,Mumbai,Bandra,North Indian,Happy House 214,20
+215,Hyderabad,Madhapur,Biryani,Urban Kitchen 215,22
+216,Mumbai,Dadar,Continental,Golden Junction 216,22
+217,Delhi,Lajpat Nagar,Chinese,Royal Kitchen 217,20
+218,Hyderabad,Banjara Hills,Fast Food,Grand Kitchen 218,22
+219,Hyderabad,Jubilee Hills,South Indian,Tasty Corner 219,20
+220,Bengaluru,Indiranagar,North Indian,Smoky Darbar 220,20

@@ -1,0 +1,11 @@
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Local setup files and generated previews
+.local_setup.sql
+.rendered/
+__pycache__/
