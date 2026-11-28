@@ -23,6 +23,11 @@ The project includes four CSVs covering January through June 2024:
 - `02_analysis_queries.sql` answers all 18 business questions and includes data-quality checks, an enriched orders view, operational analyses, a city scorecard procedure, and an index/`EXPLAIN` comparison.
 - `data/` contains the four synthetic CSVs.
 - `business_report.docx` summarizes the findings and recommends operational actions.
+- `docs/index.html` is a responsive, static dashboard designed for GitHub Pages.
+
+## View the web dashboard
+
+The dashboard is published at [QuickBite Delivery Operations](https://anshuman00002-maker.github.io/Food-sql/) when GitHub Pages deployment is enabled. The `.github/workflows/pages.yml` workflow deploys the `docs/` directory after changes are pushed to `main`. If the site has not appeared yet, check the workflow run in the repository's **Actions** tab and set **Settings > Pages > Build and deployment > Source** to **GitHub Actions** if GitHub requests a publishing source.
 
 ## Run in MySQL Workbench
 
